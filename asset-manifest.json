@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/PIZA/static/css/main.00ad5815.chunk.css",
+    "main.js": "/PIZA/static/js/main.280e94d5.chunk.js",
+    "main.js.map": "/PIZA/static/js/main.280e94d5.chunk.js.map",
+    "runtime-main.js": "/PIZA/static/js/runtime-main.aec359b7.js",
+    "runtime-main.js.map": "/PIZA/static/js/runtime-main.aec359b7.js.map",
+    "static/js/2.1e55cc64.chunk.js": "/PIZA/static/js/2.1e55cc64.chunk.js",
+    "static/js/2.1e55cc64.chunk.js.map": "/PIZA/static/js/2.1e55cc64.chunk.js.map",
+    "static/js/3.e8251840.chunk.js": "/PIZA/static/js/3.e8251840.chunk.js",
+    "static/js/3.e8251840.chunk.js.map": "/PIZA/static/js/3.e8251840.chunk.js.map",
+    "index.html": "/PIZA/index.html",
+    "static/css/main.00ad5815.chunk.css.map": "/PIZA/static/css/main.00ad5815.chunk.css.map",
+    "static/js/2.1e55cc64.chunk.js.LICENSE.txt": "/PIZA/static/js/2.1e55cc64.chunk.js.LICENSE.txt",
+    "static/media/expensive.6449ceef.jpg": "/PIZA/static/media/expensive.6449ceef.jpg",
+    "static/media/margherita.683bc9bb.jpg": "/PIZA/static/media/margherita.683bc9bb.jpg",
+    "static/media/multiplePizzas.490709e2.jpeg": "/PIZA/static/media/multiplePizzas.490709e2.jpeg",
+    "static/media/pedrotechspecial.425951cb.jpg": "/PIZA/static/media/pedrotechspecial.425951cb.jpg",
+    "static/media/pepperoni.d173e5db.jpg": "/PIZA/static/media/pepperoni.d173e5db.jpg",
+    "static/media/pineapple.a01ab9be.jpg": "/PIZA/static/media/pineapple.a01ab9be.jpg",
+    "static/media/pizza.21a1098f.jpeg": "/PIZA/static/media/pizza.21a1098f.jpeg",
+    "static/media/pizzaLeft.24b07891.jpg": "/PIZA/static/media/pizzaLeft.24b07891.jpg",
+    "static/media/pizzaLogo.fcdc67e6.png": "/PIZA/static/media/pizzaLogo.fcdc67e6.png",
+    "static/media/vegan.52cbfe9e.jpg": "/PIZA/static/media/vegan.52cbfe9e.jpg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.aec359b7.js",
+    "static/js/2.1e55cc64.chunk.js",
+    "static/css/main.00ad5815.chunk.css",
+    "static/js/main.280e94d5.chunk.js"
+  ]
+}
